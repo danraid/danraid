@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/danielraid/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://sites.google.com/view/danielraid"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.amazon.com/s?k=%22daniel+raaid%22&amp;i=digital-text&amp;__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=2GCVIQC6PLD23&amp;sprefix=daniel+raaid+%2Cdigital-text%2C214&amp;ref=nb_sb_noss_2"><img src="https://img.shields.io/badge/Books%20on%20Amazon-FF9900?style=flat-square&logo=amazon&logoColor=black" alt="Books on Amazon"/></a>
+  <a href="https://www.amazon.com/s?k=%22daniel+raaid%22&amp;i=stripbooks-intl-ship&amp;__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=DHLPTMDN4HXC&amp;sprefix=daniel+raaid+%2Cstripbooks-intl-ship%2C199&amp;ref=nb_sb_noss_2"><img src="https://img.shields.io/badge/Books%20on%20Amazon-FF9900?style=flat-square&logo=amazon&logoColor=black" alt="Books on Amazon"/></a>
 </p>
 
 ---
@@ -206,7 +206,7 @@ A four-volume technical series connecting theoretical foundations, implementatio
 | **III · Architecting and Securing AI Agent Systems** | Agent architectures, orchestration, coordination, security and system boundaries. | [Paperback](https://www.amazon.com/-/pt/dp/B0HSP7QMMH/ref=tmm_pap_swatch_0) · [Kindle](<https://www.amazon.com/-/pt/gp/product/B0HSP75N7Q?ref_=dbs_m_mng_rwt_calw_tkin_2&storeType=ebooks>) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-3) |
 | **IV · Evaluating and Operating AI Agents** | Evaluation, observability, reliability and production operations. | [Paperback](https://www.amazon.com/-/pt/dp/B0HTF2SM4P/ref=tmm_pap_swatch_0) · [Kindle](<https://www.amazon.com/-/pt/gp/product/B0H4X81GWZ?ref_=dbs_m_mng_rwt_calw_tkin_3&storeType=ebooks>) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-4) |
 
-[Browse all books by Daniel Raaid on Amazon Kindle](<https://www.amazon.com/s?k=%22daniel+raaid%22&i=digital-text&__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2GCVIQC6PLD23&sprefix=daniel+raaid+%2Cdigital-text%2C214&ref=nb_sb_noss_2>)
+[Browse all books by Daniel Raaid on Amazon](<https://www.amazon.com/s?k=%22daniel+raaid%22&i=stripbooks-intl-ship&__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=DHLPTMDN4HXC&sprefix=daniel+raaid+%2Cstripbooks-intl-ship%2C199&ref=nb_sb_noss_2>)
 
 **Fiction published under the pen name Dan Raaid:** *Os Dois Nós* ([Paperback](https://www.amazon.es/dp/B0HQB7TYVC) · [Kindle](https://www.amazon.com.br/dp/B0HQBXNBS5)).
 
@@ -356,7 +356,7 @@ I welcome professional collaboration on agentic AI, production LLM systems, appl
   <a href="https://sites.google.com/view/danielraid">
     <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.amazon.com/s?k=%22daniel+raaid%22&amp;i=digital-text&amp;__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=2GCVIQC6PLD23&amp;sprefix=daniel+raaid+%2Cdigital-text%2C214&amp;ref=nb_sb_noss_2">
+  <a href="https://www.amazon.com/s?k=%22daniel+raaid%22&amp;i=stripbooks-intl-ship&amp;__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=DHLPTMDN4HXC&amp;sprefix=daniel+raaid+%2Cstripbooks-intl-ship%2C199&amp;ref=nb_sb_noss_2">
     <img src="https://img.shields.io/badge/My%20Books-FF9900?style=for-the-badge&logo=amazon&logoColor=black" alt="Books on Amazon"/>
   </a>
 </div>
