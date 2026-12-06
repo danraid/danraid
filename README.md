@@ -202,11 +202,11 @@ A four-volume technical series connecting theoretical foundations, implementatio
 | Volume | Scope | Books and companion laboratories |
 | --- | --- | --- |
 | **I · Foundations** | Rational action, decision-making under uncertainty, learning, reasoning, planning and verification. | [Paperback](https://www.amazon.com/dp/B0HRSF36DR) · [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+I+Foundations+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-1) |
-| **II · Tools, Context and Memory for AI Agents** | Tool use, context engineering, memory and information management. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+II+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-2) |
-| **III · Architecting and Securing AI Agent Systems** | Agent architectures, orchestration, coordination, security and system boundaries. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+III+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-3) |
-| **IV · Evaluating and Operating AI Agents** | Evaluation, observability, reliability and production operations. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+IV+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-4) |
+| **II · Tools, Context and Memory for AI Agents** | Tool use, context engineering, memory and information management. | [Kindle](https://www.amazon.com/dp/B0HSP81FSB) · [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+II+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-2) |
+| **III · Architecting and Securing AI Agent Systems** | Agent architectures, orchestration, coordination, security and system boundaries. | [Kindle](https://www.amazon.com/dp/B0HSP75N7Q) · [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+III+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-3) |
+| **IV · Evaluating and Operating AI Agents** | Evaluation, observability, reliability and production operations. | [Kindle](https://www.amazon.com/dp/B0H4X81GWZ) · [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+IV+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-4) |
 
-[Browse all technical books on Amazon](https://www.amazon.com.br/s?k=daniel+raaid)
+[Browse all technical books on Amazon](https://www.amazon.com.br/s?k=daniel+raaid) · [Complete Kindle catalogue](https://www.amazon.com/s?k=%22daniel+raaid%22&i=digital-text)
 
 **Fiction published under the pen name Dan Raaid:** *Os Dois Nós* ([Paperback](https://www.amazon.es/dp/B0HQB7TYVC) · [Kindle](https://www.amazon.com.br/dp/B0HQBXNBS5)).
 
