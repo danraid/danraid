@@ -28,7 +28,7 @@ My work focuses on **agentic AI, large language models (LLMs), retrieval-augment
 
 I hold a **master's degree in Bioinformatics** and postgraduate qualifications in **Software Engineering** and **Data Engineering**. My previous experience in higher education complements my engineering practice with a research-oriented and methodical approach to complex technical challenges.
 
-As an author, I publish technical books on **context compaction, cache engineering and evaluation-driven development**, supported by openly available practical exercises and reference materials.
+As an author, I publish technical books on **agentic AI engineering, context compaction, cache engineering, skill scalability, evaluation-driven and specification-driven development**, supported by openly available practical exercises and reference materials. My research focuses on the reliability, scalability and predictive intelligence of agentic AI systems.
 
 ### Areas of expertise
 
@@ -159,7 +159,7 @@ flowchart LR
 
 ## Published Books
 
-My technical publications are available on **Amazon in paperback and Kindle formats**. Companion repositories provide open-access exercises, code and laboratory materials.
+My technical publications connect AI engineering theory, research methods and production practice. Books are published through Amazon in paperback, with Kindle editions where available. Companion repositories provide open-access exercises, code and laboratories.
 
 ### 📘 Context Compaction in Agent Harness Engineering
 *Theory, Mechanisms and Production Engineering*
@@ -182,27 +182,53 @@ A research-informed approach to continuous AI evaluation, measurable quality, te
 
 [Paperback](https://www.amazon.com.br/dp/B0HR1JV9HP) · [Kindle](https://www.amazon.com.br/dp/B0HQZPZ4Z7) · [Free exercises and code](https://github.com/danraid/edd-exercises)
 
-### 📕 Agentic AI Engineering — Volume 01
-
-*Volume 01 of the Agentic AI Engineering series: architecture, implementation and evaluation of agentic AI systems.*
-
-[Volume 01 Paperback](https://www.amazon.com.br/dp/B0HRSF36FR) · [Free laboratories, Vol. 1](https://github.com/danraid/Agentic-AI-Engineering-VOL-1) · [Vol. 2](https://github.com/danraid/Agentic-AI-Engineering-VOL-2) · [Vol. 3](https://github.com/danraid/Agentic-AI-Engineering-VOL-3) · [Vol. 4](https://github.com/danraid/Agentic-AI-Engineering-VOL-4)
-
 ### 📒 Spec-Driven Development
 
-*Specification-led engineering, from explicit requirements to implementation and validation.*
+Specification-led engineering, from explicit requirements to implementation and validation.
 
-[Paperback](https://www.amazon.com.br/dp/B0HRSJCGQV) · [Free exercises and code](https://github.com/danraid/sdd-exercises)
+[Paperback](https://www.amazon.com.br/dp/B0HRSJCGQV) · [Kindle search](https://www.amazon.com/s?k=Spec-Driven+Development+Daniel+Raaid&i=digital-text) · [Free exercises and code](https://github.com/danraid/sdd-exercises)
 
-**Fiction published under the pen name Dan Raaid:** [*Os Dois Nós* (Kindle)](https://www.amazon.com.br/dp/B0HQBXNBS5).
+### 📕 The Skill Bottleneck
+*Engineering Scalable AI Agents with Skills, Subagents, Playbooks, and MCP*
 
-> Publication links above refer to Amazon listings verified in November 2026. Companion repositories provide independent learning materials; no purchase is required to use them.
+Explores the capability–quality trade-off in agentic systems and architectural strategies for scalable capability exposure, skill retrieval, specialised subagents, playbook-driven execution and tool boundaries. Includes experimental design, worked exercises and executable laboratories.
+
+[Paperback](https://www.amazon.com/dp/B0HTCK5R86) · [Kindle search](https://www.amazon.com/s?k=The+Skill+Bottleneck+Daniel+Raaid&i=digital-text) · [Free exercises and laboratories](https://github.com/danraid/The-Skill-Bottleneck-Exercises)
+
+### 📚 Agentic AI Engineering: From Theory to Production (Volumes I–IV)
+
+A four-volume technical series connecting theoretical foundations, implementation, architecture, security, evaluation and production operations.
+
+| Volume | Scope | Books and companion laboratories |
+| --- | --- | --- |
+| **I · Foundations** | Rational action, decision-making under uncertainty, learning, reasoning, planning and verification. | [Paperback](https://www.amazon.com/dp/B0HRSF36DR) · [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+I+Foundations+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-1) |
+| **II · Tools, Context and Memory for AI Agents** | Tool use, context engineering, memory and information management. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+II+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-2) |
+| **III · Architecting and Securing AI Agent Systems** | Agent architectures, orchestration, coordination, security and system boundaries. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+III+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-3) |
+| **IV · Evaluating and Operating AI Agents** | Evaluation, observability, reliability and production operations. | [Amazon search](https://www.amazon.com/s?k=Agentic+AI+Engineering+Volume+IV+Daniel+Raaid) · [Labs](https://github.com/danraid/Agentic-AI-Engineering-VOL-4) |
+
+[Browse all technical books on Amazon](https://www.amazon.com.br/s?k=daniel+raaid)
+
+**Fiction published under the pen name Dan Raaid:** *Os Dois Nós* ([Paperback](https://www.amazon.es/dp/B0HQB7TYVC) · [Kindle](https://www.amazon.com.br/dp/B0HQBXNBS5)).
+
+> Catalogue updated in December 2026 using KDP publication confirmations. Amazon search links are provided where a format-specific product identifier could not be matched reliably to its title or volume. Companion repositories are freely accessible; no purchase is required.
 
 ---
 
 ## Research & Experimental AI Engineering
 
-I investigate the reliability of agentic AI through reproducible experiments, controlled evaluations and research-oriented prototypes. My current themes include **memory integrity, multi-agent failure propagation and evidence-grounded retrieval**. The research repositories document their protocols, limitations and validation stages; exploratory observations are not presented as confirmed findings.
+My research investigates reliable, scalable and measurable agentic AI through controlled experiments, reproducible benchmarks and research-oriented prototypes. The programme distinguishes hypotheses, protocol and instrument development, exploratory observations and confirmatory evidence.
+
+### Research Areas
+
+| Area | Research focus |
+| --- | --- |
+| 🧠 **Agent memory and context integrity** | Constraint preservation, context compaction, memory safety and long-running agent behaviour. |
+| 🕸️ **Multi-agent reliability** | Failure propagation, instability, fault containment and independent verification. |
+| 🏗️ **Scalable agentic AI architectures** | Skills, specialised subagents, selective tool exposure, routing and the capability–quality trade-off. |
+| 📊 **Predictive intelligence and evaluation-driven engineering** | Machine learning for agent workflows, experimental design, reproducible benchmarks and operational reliability. |
+| ⚡ **Context and cache engineering** | Retrieval, information reuse, optimisation and correctness. |
+
+### Selected Research Programmes and Applied Projects
 
 ### 🧠 [When Agent Memory Becomes Unsafe](https://github.com/danraid/When-Agent-Memory-Becomes-Unsafe)
 **Topics:** Agent Memory · Context Compaction · Constraint Preservation · AI Safety
@@ -211,12 +237,39 @@ I investigate the reliability of agentic AI through reproducible experiments, co
 
 **Abstract:** Investigates whether repeated LLM-driven context compaction preserves evolving authorised constraints when agents make subsequent decisions. Compares full-history, recent-window, recursive-summary and pinned-constraint strategies using controlled tasks. The repository distinguishes protocol and instrument validation from confirmatory scientific evidence.
 
-### 🕸️ [Failure Propagation and Instability in Multi-Agent AI Systems](https://github.com/danraid/Failure-Propagation-and-Instability-in-Multi-Agent-AI-Systems)
-**Topics:** Multi-Agent Systems · Error Propagation · Verification · Fault Injection
+### 🕸️ Failure Propagation and Instability in Multi-Agent AI Systems
+**Topics:** Multi-Agent Systems · Error Propagation · Fault Containment · Independent Verification
 
 <sub><img src="https://img.shields.io/badge/Research-Multi--Agent%20Reliability-0F766E?style=flat-square&logo=githubactions&logoColor=white" alt="Multi-agent reliability research"/></sub>
 
-**Abstract:** Studies how incorrect observations and contaminated tool messages can propagate through agent interactions and affect final task outcomes. Explores independent verification, message quarantine and checker-feedback mechanisms across controlled exploratory tasks. Findings remain bounded by the tested environments and research stage.
+**Abstract:** Studies how incorrect observations and contaminated tool messages can propagate through agent interactions and affect final task outcomes. Explores independent verification, message quarantine and checker-feedback mechanisms across controlled tasks.
+
+*Research in progress; repository access restricted.*
+
+### 🏗️ Scalable Agentic AI Architectures
+**Topics:** Skill Scalability · Specialised Subagents · Progressive Disclosure · Routing · Capability–Quality Trade-offs
+
+<sub><img src="https://img.shields.io/badge/Research-Agentic%20Architectures-4338CA?style=flat-square&logo=github&logoColor=white" alt="Scalable agentic architectures research"/></sub>
+
+**Abstract:** Investigates how capability exposure, semantic overlap and selective disclosure may affect agent task success, reliability, latency and cost. Examines architectural alternatives involving specialised subagents, playbooks and tool boundaries, with a focus on controlled evaluation rather than assumed performance benefits.
+
+*Research in progress; repository access restricted.*
+
+### 📊 Predictive Intelligence in Agentic AI Systems
+**Topics:** Predictive Machine Learning · Agent Workflows · Experimental Design · Operational Reliability
+
+<sub><img src="https://img.shields.io/badge/Research-Predictive%20Intelligence-1D4ED8?style=flat-square&logo=scikitlearn&logoColor=white" alt="Predictive intelligence research"/></sub>
+
+**Abstract:** Investigates two complementary directions: agents operating predictive machine learning workflows, and predictive models supporting agent decisions and operational reliability. The research emphasises matched baselines, reproducibility, rigorous evaluation and separation between exploratory and confirmatory experiments.
+
+*Research in progress; repository access restricted.*
+
+### ⚡ Context and Cache Engineering
+**Topics:** Context Lifecycle · Information Reuse · Cache Correctness · Retrieval · Inference Optimisation
+
+<sub><img src="https://img.shields.io/badge/Research-Context%20%26%20Cache-0E7490?style=flat-square&logo=redis&logoColor=white" alt="Context and cache engineering"/></sub>
+
+**Focus:** Studies engineering strategies for preserving relevant information and reusing computational results without compromising correctness, provenance or agent constraints. Related learning materials: [Context Compaction](https://github.com/danraid/context-compaction-exercises) · [Cache Engineering](https://github.com/danraid/cache-exercises) · [Eval-Driven Development](https://github.com/danraid/edd-exercises).
 
 ### 🔎 [RAG Knowledge Assistant](https://github.com/danraid/RAG-Knowledge-Assistant)
 **Topics:** Retrieval-Augmented Generation · Embeddings · Vector Search · Grounded Answers
