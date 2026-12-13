@@ -14,7 +14,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danielraid/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://sites.google.com/view/danielraid"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.amazon.com/s?k=%22daniel+raaid%22&amp;i=stripbooks-intl-ship&amp;__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=DHLPTMDN4HXC&amp;sprefix=daniel+raaid+%2Cstripbooks-intl-ship%2C199&amp;ref=nb_sb_noss_2"><img src="https://img.shields.io/badge/Books%20on%20Amazon-FF9900?style=flat-square&logo=amazon&logoColor=black" alt="Books on Amazon"/></a>
 </p>
 
